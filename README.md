@@ -1,7 +1,7 @@
 # Data-Pack-4
 Organiser I & Organiser II - Data Pack Case - Data Pack With No Bump - Pre-Release
 
-A 3D Model file of a PSION Organiser II (all family) Data Pack Case. The intention to allow design of modified cases and enable part clearance of electronics within the case to be more readily determined, this version has, modified grooves and no registration bump to make removal easier.
+A 3D Model file of a PSION Organiser II (all family) Data Pack Case. The intention to allow design of modified cases and enable part clearance of electronics within the case to be more readily determined. This version has, modified grooves and no registration bump to make removal easier. Such a modification might be of particular benefit with RAM Packs as these are readily corrupted when used with the COMMS link. Other scenarios are when loading programs such as TSR programs which once loaded do not used the data pack.
 
 <div align="center">
   <div style="display: flex; align-items: flex-start;">
